@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Questionnaire</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>COMPUTER PROGRAMMING</h1>
+            <p>Multiple-Choice Questionnaire</p>
+            <p>CUTE SIR EMPINO</p>
+        </header>
+
+        <section class="instructions">
+            <h2>Instructions</h2>
+            <p>
+                Read each question carefully. Choose the correct answer
+                from the four given choices: A, B, C, or D.
+            </p>
+        </section>
+
+        <form id="quizForm">
+
+            <div class="question">
+                <h3>1. What does HTML stand for?</h3>
+                <label><input type="radio" name="q1" value="A"> A. Hyper Text Markup Language</label>
+                <label><input type="radio" name="q1" value="B"> B. High Tech Modern Language</label>
+                <label><input type="radio" name="q1" value="C"> C. Hyper Transfer Machine Language</label>
+                <label><input type="radio" name="q1" value="D"> D. Home Tool Markup Language</label>
+            </div>
+
+            <div class="question">
+                <h3>2. Which HTML tag is used to create a hyperlink?</h3>
+                <label><input type="radio" name="q2" value="A"> A. &lt;p&gt;</label>
+                <label><input type="radio" name="q2" value="B"> B. &lt;a&gt;</label>
+                <label><input type="radio" name="q2" value="C"> C. &lt;h1&gt;</label>
+                <label><input type="radio" name="q2" value="D"> D. &lt;img&gt;</label>
+            </div>
+
+            <div class="question">
+                <h3>3. What is the main purpose of CSS?</h3>
+                <label><input type="radio" name="q3" value="A"> A. To store information</label>
+                <label><input type="radio" name="q3" value="B"> B. To create databases</label>
+                <label><input type="radio" name="q3" value="C"> C. To style and design web pages</label>
+                <label><input type="radio" name="q3" value="D"> D. To browse the internet</label>
+            </div>
+
+            <div class="question">
+                <h3>4. Which tag is used to insert an image in HTML?</h3>
+                <label><input type="radio" name="q4" value="A"> A. &lt;image&gt;</label>
+                <label><input type="radio" name="q4" value="B"> B. &lt;picture&gt;</label>
+                <label><input type="radio" name="q4" value="C"> C. &lt;src&gt;</label>
+                <label><input type="radio" name="q4" value="D"> D. &lt;img&gt;</label>
+            </div>
+
+            <div class="question">
+                <h3>5. Which programming language makes web pages interactive?</h3>
+                <label><input type="radio" name="q5" value="A"> A. JavaScript</label>
+                <label><input type="radio" name="q5" value="B"> B. HTML</label>
+                <label><input type="radio" name="q5" value="C"> C. CSS</label>
+                <label><input type="radio" name="q5" value="D"> D. SQL</label>
+            </div>
+
+            <div class="question">
+                <h3>6. What does URL stand for?</h3>
+                <label><input type="radio" name="q6" value="A"> A. Universal Reading Link</label>
+                <label><input type="radio" name="q6" value="B"> B. Uniform Resource Locator</label>
+                <label><input type="radio" name="q6" value="C"> C. United Resource Language</label>
+                <label><input type="radio" name="q6" value="D"> D. User Reference Location</label>
+            </div>
+
+            <div class="question">
+                <h3>7. Which HTML tag is used for the largest heading?</h3>
+                <label><input type="radio" name="q7" value="A"> A. &lt;h6&gt;</label>
+                <label><input type="radio" name="q7" value="B"> B. &lt;head&gt;</label>
+                <label><input type="radio" name="q7" value="C"> C. &lt;h1&gt;</label>
+                <label><input type="radio" name="q7" value="D"> D. &lt;title&gt;</label>
+            </div>
+
+            <div class="question">
+                <h3>8. Which CSS property changes the background color?</h3>
+                <label><input type="radio" name="q8" value="A"> A. color</label>
+                <label><input type="radio" name="q8" value="B"> B. font-size</label>
+                <label><input type="radio" name="q8" value="C"> C. text-align</label>
+                <label><input type="radio" name="q8" value="D"> D. background-color</label>
+            </div>
+
+            <div class="question">
+                <h3>9. What is the purpose of the &lt;title&gt; tag?</h3>
+                <label><input type="radio" name="q9" value="A"> A. To display the webpage title on the browser tab</label>
+                <label><input type="radio" name="q9" value="B"> B. To insert pictures</label>
+                <label><input type="radio" name="q9" value="C"> C. To create paragraphs</label>
+                <label><input type="radio" name="q9" value="D"> D. To change the background</label>
+            </div>
+
+            <div class="question">
+                <h3>10. Which HTML tag is used to create a paragraph?</h3>
+                <label><input type="radio" name="q10" value="A"> A. &lt;h1&gt;</label>
+                <label><input type="radio" name="q10" value="B"> B. &lt;p&gt;</label>
+                <label><input type="radio" name="q10" value="C"> C. &lt;br&gt;</label>
+                <label><input type="radio" name="q10" value="D"> D. &lt;div&gt;</label>
+            </div>
+
+            <button type="submit">SUBMIT ANSWERS</button>
+
+        </form>
+
+        <div id="result" aria-live="polite">
+            <h2>Your Results</h2>
+            <h1 id="score"></h1>
+            <p id="message"></p>
+        </div>
+
+        <section class="answer-key">
+            <h2>ANSWER KEY</h2>
+            <ol>
+                <li>A - Hyper Text Markup Language</li>
+                <li>B - &lt;a&gt;</li>
+                <li>C - To style and design web pages</li>
+                <li>D - &lt;img&gt;</li>
+                <li>A - JavaScript</li>
+                <li>B - Uniform Resource Locator</li>
+                <li>C - &lt;h1&gt;</li>
+                <li>D - background-color</li>
+                <li>A - Browser tab title</li>
+                <li>B - &lt;p&gt;</li>
+            </ol>
+        </section>
+
+        <footer>
+
+</body>
+</html>

@@ -1,0 +1,269 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    padding: 40px 15px;
+    color: #ffffff;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)),
+        url("https://cdnb.artstation.com/p/assets/images/images/045/654/387/large/a-n-t-r-anon-room-by-circle-2png.jpg?1643219683");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 800px;
+    width: 100%;
+    margin: auto;
+    padding: 30px;
+
+    background: rgba(10, 20, 35, 0.90);
+    border: 1px solid rgba(85, 200, 255, 0.4);
+    border-radius: 15px;
+
+    box-shadow: 0 0 25px rgba(0, 140, 255, 0.25);
+    backdrop-filter: blur(10px);
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    background: rgba(15, 45, 75, 0.95);
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+
+    border: 1px solid #2196f3;
+    box-shadow: 0 0 15px rgba(33, 150, 243, 0.3);
+}
+
+header h1 {
+    margin-bottom: 10px;
+    color: #55c8ff;
+    font-size: 32px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 12px #2196f3;
+}
+
+header p {
+    margin: 7px;
+    color: #dceeff;
+    font-size: 15px;
+}
+
+/* INSTRUCTIONS */
+.instructions {
+    margin-bottom: 25px;
+}
+
+.instructions h2 {
+    color: #55c8ff;
+    margin-bottom: 10px;
+}
+
+.instructions p {
+    color: #e0e8f0;
+    line-height: 1.7;
+}
+
+/* QUESTIONS */
+.question {
+    margin-bottom: 25px;
+    padding: 20px;
+
+    background: rgba(30, 50, 70, 0.90);
+    border-radius: 10px;
+    border-left: 4px solid #2196f3;
+
+    transition: 0.3s ease;
+}
+
+.question:hover {
+    background: rgba(40, 65, 90, 0.95);
+    box-shadow: 0 0 15px rgba(33, 150, 243, 0.2);
+}
+
+.question h3 {
+    margin-bottom: 15px;
+    font-size: 17px;
+    color: #62ceff;
+    line-height: 1.5;
+}
+
+/* ANSWER CHOICES */
+label {
+    display: block;
+    padding: 11px;
+    margin: 5px 0;
+
+    color: #f1f5f9;
+    cursor: pointer;
+    border-radius: 6px;
+
+    transition: 0.2s ease;
+}
+
+label:hover {
+    background: rgba(33, 150, 243, 0.2);
+    color: #65d4ff;
+}
+
+input[type="radio"] {
+    margin-right: 10px;
+    accent-color: #2196f3;
+    cursor: pointer;
+}
+
+input[type="radio"]:disabled {
+    cursor: not-allowed;
+}
+
+/* SUBMIT BUTTON */
+button {
+    width: 100%;
+    padding: 15px;
+
+    background: #087bd1;
+    color: white;
+
+    border: 1px solid #55c8ff;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #005da8;
+    box-shadow: 0 0 18px rgba(33, 150, 243, 0.7);
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background: #475569;
+    cursor: not-allowed;
+    opacity: 0.7;
+    transform: none;
+    box-shadow: none;
+}
+
+/* SCORE RESULT */
+#result {
+    display: none;
+    margin-top: 30px;
+    padding: 30px;
+
+    text-align: center;
+
+    background: rgba(10, 70, 50, 0.95);
+    border: 2px solid #4ade80;
+    border-radius: 12px;
+
+    box-shadow: 0 0 20px rgba(74, 222, 128, 0.3);
+}
+
+#result h2 {
+    color: #86efac;
+    margin-bottom: 15px;
+}
+
+#score {
+    font-size: 50px;
+    color: #4ade80;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px rgba(74, 222, 128, 0.6);
+}
+
+#message {
+    color: white;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* ANSWER KEY */
+.answer-key {
+    margin-top: 30px;
+    padding: 25px;
+
+    background: rgba(20, 40, 65, 0.95);
+    border: 1px solid rgba(85, 200, 255, 0.4);
+    border-radius: 10px;
+}
+
+.answer-key h2 {
+    color: #55c8ff;
+    margin-bottom: 15px;
+    text-shadow: 0 0 8px rgba(0, 174, 255, 0.4);
+}
+
+.answer-key ol {
+    padding-left: 25px;
+}
+
+.answer-key li {
+    margin-bottom: 12px;
+    color: #e0eaff;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #a9c5dd;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .container {
+        padding: 18px;
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .question {
+        padding: 15px;
+    }
+
+    .question h3 {
+        font-size: 15px;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    #score {
+        font-size: 40px;
+    }
+
+    #message {
+        font-size: 15px;
+    }
+}
